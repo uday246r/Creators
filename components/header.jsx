@@ -48,14 +48,14 @@ const Header = () => {
           <Link
           href="#testimonials"
           className="text-white font-medium transition-all duration-300
-          hover:text-purrple-300 cursor-pointer"
+          hover:text-purple-300 cursor-pointer"
           >
             Testimonials
           </Link>
           </div>
       )}
 
-<div className="flex item-center gap-2 sm:gap-3 flex-shrink-0">
+<div className="flex items-center gap-2 sm:gap-3 flex-shrink-0">
       <Authenticated>
         <Link href="/dashboard">
         <Button variant="outline" className="hidden sm:flex" size="sm" >
